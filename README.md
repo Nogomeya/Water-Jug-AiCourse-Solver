@@ -86,7 +86,7 @@ Introduction to Artificial Intelligence · Project 07 · Uninformed Search
 
 | Developed by | |
 |---|---|
-| Abdelrahman Nagm eldin Abdelkader | Hossam Hasan Gaber |
+| Abdelrahman Nagm eldin (team leader) | Hossam Hasan Gaber |
 | Hasan Ahmed Yasin | Adham Ahmed Mohamed |
 
 **Supervised by** Dr. Noha Yahia and Eng. Osama Mohamed.
