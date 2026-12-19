@@ -1,0 +1,8 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+water_jug_history.json
+history_before_merge.json
